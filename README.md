@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Josué</h1>
+<h1 align="center">Hola, soy Peter</h1>
 
 <p align="center">
   <b>Diseñador y desarrollador frontend · Marketing digital</b>
