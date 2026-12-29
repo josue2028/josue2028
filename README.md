@@ -26,8 +26,3 @@
 - Investigación sobre la enseñanza de la programación orientada a objetos en Java con **PRIMM**, **problemas de Parsons** y **TDD**.
 - Productos web para negocios reales: catálogos, landings y herramientas internas.
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=josue2028&layout=compact&hide_border=true&langs_count=6&theme=transparent" alt="Lenguajes más usados" />
-</p>
