@@ -1,12 +1,16 @@
 <h1 align="center">Hola, soy Josué</h1>
 
 <p align="center">
-  Desarrollador de software en Colombia. Construyo aplicaciones web de punta a punta:<br>
-  interfaces cuidadas, lógica de negocio clara y despliegues que funcionan.
+  <b>Diseñador y desarrollador frontend · Marketing digital</b>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,nodejs,graphql,php,laravel,java,mysql,docker,aws,git&perline=8" alt="Tecnologías" />
+  Desde Colombia, diseño y construyo experiencias web que se ven bien y venden mejor:<br>
+  interfaces cuidadas, landings que convierten, identidad visual y campañas para redes.
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,react,ts,js,html,css,tailwind,vite,nodejs,graphql,php,laravel,java,mysql,docker,aws,git&perline=9" alt="Tecnologías" />
 </p>
 
 ---
@@ -23,6 +27,8 @@
 
 ### En qué ando
 
+- Diseño de interfaces y landings enfocadas en conversión.
+- Marketing digital: contenido, anuncios y marca para negocios y artistas.
 - Investigación sobre la enseñanza de la programación orientada a objetos en Java con **PRIMM**, **problemas de Parsons** y **TDD**.
 - Productos web para negocios reales: catálogos, landings y herramientas internas.
 
